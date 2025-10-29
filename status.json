@@ -1,82 +1,82 @@
 {
     "https://www.google.com": {
         "status": "UP",
-        "response_time": 938,
+        "response_time": 965,
         "uptime": 100.0,
-        "last_checked": "2025-10-29 17:34:25",
-        "total": 169,
-        "up": 169
+        "last_checked": "2025-10-29 17:41:34",
+        "total": 184,
+        "up": 184
     },
     "https://www.github.com": {
         "status": "UP",
-        "response_time": 754,
+        "response_time": 706,
         "uptime": 100.0,
-        "last_checked": "2025-10-29 17:34:32",
-        "total": 169,
-        "up": 169
+        "last_checked": "2025-10-29 17:41:39",
+        "total": 184,
+        "up": 184
     },
     "https://youtube.com": {
         "status": "UP",
-        "response_time": 2257,
-        "uptime": 99.41,
-        "last_checked": "2025-10-29 17:34:29",
-        "total": 169,
-        "up": 168
+        "response_time": 1287,
+        "uptime": 99.46,
+        "last_checked": "2025-10-29 17:41:37",
+        "total": 184,
+        "up": 183
     },
     "https://www.leetcode.com": {
         "status": "Blocked by Site (403)",
-        "response_time": 628,
+        "response_time": 747,
         "uptime": 0.0,
-        "last_checked": "2025-10-29 17:34:30",
-        "total": 169,
+        "last_checked": "2025-10-29 17:41:38",
+        "total": 184,
         "up": 0
     },
     "https://www.codeforces.com": {
         "status": "Blocked by Site (403)",
-        "response_time": 416,
+        "response_time": 341,
         "uptime": 0.0,
-        "last_checked": "2025-10-29 17:34:30",
-        "total": 169,
+        "last_checked": "2025-10-29 17:41:38",
+        "total": 184,
         "up": 0
     },
     "https://www.wikipedia.org": {
         "status": "UP",
-        "response_time": 542,
+        "response_time": 393,
         "uptime": 100.0,
-        "last_checked": "2025-10-29 17:34:31",
-        "total": 169,
-        "up": 169
+        "last_checked": "2025-10-29 17:41:38",
+        "total": 184,
+        "up": 184
     },
     "https://www.linkedin.com": {
         "status": "UP",
-        "response_time": 1065,
-        "uptime": 97.04,
-        "last_checked": "2025-10-29 17:34:33",
-        "total": 169,
-        "up": 164
+        "response_time": 617,
+        "uptime": 97.28,
+        "last_checked": "2025-10-29 17:41:40",
+        "total": 184,
+        "up": 179
     },
     "https://www.reddit.com": {
         "status": "Blocked by Site (403)",
-        "response_time": 787,
+        "response_time": 755,
         "uptime": 0.0,
-        "last_checked": "2025-10-29 17:34:34",
-        "total": 169,
+        "last_checked": "2025-10-29 17:41:40",
+        "total": 184,
         "up": 0
     },
     "https://www.gmail.com": {
         "status": "UP",
-        "response_time": 1703,
+        "response_time": 2403,
         "uptime": 100.0,
-        "last_checked": "2025-10-29 17:34:35",
-        "total": 102,
-        "up": 102
+        "last_checked": "2025-10-29 17:41:43",
+        "total": 117,
+        "up": 117
     },
     "https://www.eduprime.com": {
         "status": "UP",
-        "response_time": 3007,
+        "response_time": 2653,
         "uptime": 100.0,
-        "last_checked": "2025-10-29 17:34:38",
-        "total": 94,
-        "up": 94
+        "last_checked": "2025-10-29 17:41:46",
+        "total": 109,
+        "up": 109
     }
 }
